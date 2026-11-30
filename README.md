@@ -1,4 +1,4 @@
-#CELLDAS: Robot Trajectory Generation and Collision Avoidance
+# CELLDAS: Robot Trajectory Generation and Collision Avoidance
 
 ## Acknowledgments 
 I would like to express my sincere gratitude to my advisors and colleagues for 
